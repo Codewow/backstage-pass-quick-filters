@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "id": "backstagepass.quickfilters",
+  "name": "Backstage Pass Quick Filters",
+  "version": "0.1.0",
+  "author": "Codewow",
+  "description": "Quick filter chips right on the Quickplay song list: custom or built-in songs, decade, length and vocals. Press a number key or click a chip and the list updates at once.",
+  "website": "https://github.com/Codewow/backstage-pass-quick-filters",
+  "updates": {
+    "github": "Codewow/backstage-pass-quick-filters"
+  },
+  "dependencies": {},
+  "incompatible": [],
+  "plugins": [
+    "plugins/BackstagePass.QuickFilters.dll"
+  ]
+}
